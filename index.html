@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RHON ASHLY DAYRIT | Portfolio</title>
+  <meta name="description" content="Personal portfolio of Your Name - student, builder, and creator." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Brand colors: change these to YOUR palette (mood first, colors second!)
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#1f1b2e',      // dark text / dark sections
+            paper: '#fff8ef',    // page background
+            sun: '#ff8a3d',      // main accent
+            sea: '#1fa2a6',      // secondary accent
+            blush: '#ffd9c2'     // soft accent
+          },
+          fontFamily: {
+            display: ['"Fraunces"', 'serif'],
+            body: ['"DM Sans"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="bg-paper text-ink font-body antialiased">
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="sticky top-0 z-50 bg-paper/90 backdrop-blur border-b border-ink/10">
+    <nav class="max-w-6xl mx-auto flex items-center justify-between px-4 py-3" aria-label="Main navigation">
+      <a href="#hero" class="font-display text-xl font-bold">RHONASHLY<span class="text-sun">DAYRIT</span></a>
+      <ul class="flex flex-wrap gap-x-4 gap-y-1 text-sm font-medium justify-end">
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#video">Video</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. HERO ============ -->
+    <section id="hero" class="hero-bg relative overflow-hidden">
+      <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+        <div class="order-2 md:order-1">
+          <p class="uppercase tracking-widest text-sm font-semibold text-sea mb-3">Hello, I'm</p>
+          <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl font-black leading-tight">
+            RHON ASHLY DAYRIT
+          </h1>
+          <!-- Write this in YOUR own words -->
+          <p class="mt-5 text-lg md:text-xl max-w-xl">
+            I design clean interfaces in Figma and build responsive websites with HTML, Tailwind CSS, and Python. Outside of code, I love turning late-night street food cravings and lo-fi playlists into the fuel behind every detail I ship.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#projects" class="btn-primary">I'm pruod to be cadet advance ROTC Officer </a>
+            <a href="#contact" class="btn-ghost">Hello! Good day everyone</a>
+          </div>
+        </div>
+
+        <div class="order-1 md:order-2 flex justify-center">
+          <div class="profile-frame">
+            <img src="image/image.0.jpg"
+                 alt="Professional portrait of Your Name smiling at the camera"
+                 width="400" height="400"
+                 class="w-full h-full object-cover" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. VIDEO INTRODUCTION ============ -->
+    <section id="video" class="bg-ink text-paper">
+      <div class="max-w-4xl mx-auto px-4 py-16 md:py-20">
+        <h2 class="section-title text-paper">Meet me in 34 seconds</h2>
+        <p class="mt-2 text-paper/80 max-w-2xl">
+          A quick intro of who I am and the project I'm proudest of.
+        </p>
+        <div class="mt-8 rounded-2xl overflow-hidden shadow-2xl ring-4 ring-sun/60 aspect-video bg-black">
+          <video class="w-full h-full" controls preload="metadata" poster="images/video-poster.jpg">
+            <source src="image/video.1.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. ABOUT ME ============ -->
+    <section id="about" class="max-w-6xl mx-auto px-4 py-16 md:py-24">
+      <h2 class="section-title">About me</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <article class="card">
+          <h3 class="card-title">Where I'm from</h3>
+          <p>Describe your hometown, your family, the place that shaped you. Mention a sight, a smell, a food, something only you would say.</p>
+        </article>
+        <article class="card">
+          <h3 class="card-title">How I got into tech</h3>
+          <p>Tell the real story: the first game you modded, the first site you broke, the moment you thought "I want to build this."</p>
+        </article>
+        <article class="card">
+          <h3 class="card-title">What drives me</h3>
+          <p>What do you care about? What do you want to build for the people around you? Finish with something you're curious about right now.</p>
+        </article>
+      </div>
+
+      <!-- Personal touch: things that are "you" -->
+      <ul class="mt-8 flex flex-wrap gap-3" aria-label="Things I love">
+        <li class="chip">Hobby one</li>
+        <li class="chip">Favorite music</li>
+        <li class="chip">Game you play</li>
+        <li class="chip">Food you can't skip</li>
+      </ul>
+    </section>
+
+    <!-- ============ 4. SKILLS / TOOLS ============ -->
+    <section id="skills" class="bg-blush/50">
+      <div class="max-w-6xl mx-auto px-4 py-16 md:py-24">
+        <h2 class="section-title">Skills &amp; tools</h2>
+        <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <div class="card bg-white">
+            <h3 class="card-title">Design</h3>
+            <ul class="flex flex-wrap gap-2 mt-3">
+              <li class="tag">Figma</li>
+              <li class="tag">Canva</li>
+              <li class="tag">Color &amp; typography</li>
+            </ul>
+          </div>
+
+          <div class="card bg-white">
+            <h3 class="card-title">Frontend</h3>
+            <ul class="flex flex-wrap gap-2 mt-3">
+              <li class="tag">HTML</li>
+              <li class="tag">Tailwind CSS</li>
+              <li class="tag">Responsive layouts</li>
+            </ul>
+          </div>
+
+          <div class="card bg-white">
+            <h3 class="card-title">Back-end &amp; Other</h3>
+            <ul class="flex flex-wrap gap-2 mt-3">
+              <li class="tag">Python</li>
+              <li class="tag">Git &amp; GitHub</li>
+              <li class="tag">Vercel</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. PROJECTS ============ -->
+    <section id="projects" data-dakpankaboi="Claude" class="max-w-6xl mx-auto px-4 py-16 md:py-24">
+      <h2 class="section-title">Projects</h2>
+      <div class="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <article class="project-card">
+          <img src="image/image.1.jpeg" alt="Screenshot of Project One" width="600" height="400" loading="lazy" class="project-img" />
+          <div class="p-5">
+            <h3 class="font-display text-xl font-bold">Project One Title</h3>
+            <p class="mt-2 text-sm">Short description: what it is, who it's for, and what problem it solves.</p>
+            <p class="mt-3 text-sm"><span class="font-semibold">My role:</span> Designer &amp; developer</p>
+            <ul class="mt-3 flex flex-wrap gap-2">
+              <li class="tag">HTML</li><li class="tag">Tailwind</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="image/image.2.webp" alt="Screenshot of Project Two" width="600" height="400" loading="lazy" class="project-img" />
+          <div class="p-5">
+            <h3 class="font-display text-xl font-bold">Project Two Title</h3>
+            <p class="mt-2 text-sm">Short description of the project and what you're proud of in it.</p>
+            <p class="mt-3 text-sm"><span class="font-semibold">My role:</span> Your role here</p>
+            <ul class="mt-3 flex flex-wrap gap-2">
+              <li class="tag">Figma</li><li class="tag">Python</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="image/image.3.jpeg" alt="Screenshot of Project Three" width="600" height="400" loading="lazy" class="project-img" />
+          <div class="p-5">
+            <h3 class="font-display text-xl font-bold">Project Three Title</h3>
+            <p class="mt-2 text-sm">Short description of the project and what you learned from it.</p>
+            <p class="mt-3 text-sm"><span class="font-semibold">My role:</span> Your role here</p>
+            <ul class="mt-3 flex flex-wrap gap-2">
+              <li class="tag">Tool</li><li class="tag">Tool</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ 6. CONTACT ============ -->
+    <section id="contact" class="bg-ink text-paper">
+      <div class="max-w-4xl mx-auto px-4 py-16 md:py-24 text-center">
+        <h2 class="section-title text-paper">Let's make something together</h2>
+        <!-- Short closing line in your own words -->
+        <p class="mt-4 text-paper/80 max-w-xl mx-auto">
+          Got an idea, a question, or just want to say hi? My inbox is always open.
+        </p>
+        <ul class="mt-8 flex flex-wrap justify-center gap-4">
+          <li><a class="btn-primary" href="mailto:you@example.com">drhonashly@gmail.com</a></li>
+          <li><a class="btn-ghost-light" href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a class="btn-ghost-light" href="https://www.linkedin.com/in/yourusername" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a class="btn-ghost-light" href="https://www.instagram.com/yourusername" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-ink text-paper/60 text-center text-sm py-6 border-t border-paper/10">
+    <p>&copy; 2026 RHON ASHLY DAYRIT. Built with HTML &amp; Tailwind CSS.</p>
+  </footer>
+
+</body>
+</html>
